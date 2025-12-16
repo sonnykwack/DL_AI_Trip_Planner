@@ -1,0 +1,7 @@
+streamlit
+openai
+tavily-python
+folium
+streamlit-folium
+pandas
+openpyxl
